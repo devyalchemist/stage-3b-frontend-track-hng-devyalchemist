@@ -41,3 +41,67 @@ Make sure you have these installed:
   ```bash
   npm install -g expo-cli
   ```
+
+📦 Installation
+
+Clone the repository:
+
+git clone https://github.com/your-username/todo-app.git
+cd todo-app
+
+Install dependencies:
+
+npm install
+
+🔗 Backend Setup (Convex)
+
+Create a Convex project
+
+Sign up or log in at convex.dev
+.
+
+Create a new project in your Convex dashboard.
+
+Deploy your backend functions
+
+npx convex deploy
+
+Configure Convex URL
+
+Copy your project’s Convex URL from the dashboard.
+
+Open app/\_layout.tsx and replace:
+
+const convexurl = "YOUR_CONVEX_URL";
+
+▶️ Running the App
+
+Start the development server:
+
+npm start
+
+Then choose how to run:
+
+📱 Scan the QR code with Expo Go (Android/iOS).
+
+🧩 Run on Android emulator → press a.
+
+🍎 Run on iOS simulator → press i.
+
+Run directly on specific platforms:
+
+npm run android
+npm run ios
+npm run web
+
+📁 Project Structure
+.
+├── app/ # Main screens and navigation (Expo Router)
+├── assets/ # Static assets (fonts, images)
+├── components/ # Reusable UI components
+├── constants/ # Theme settings and constant values
+├── convex/ # Convex backend functions and schema
+├── hooks/ # Custom React hooks
+├── scripts/ # Helper scripts
+├── README.md # Project documentation
+└── package.json # Dependencies and scripts
